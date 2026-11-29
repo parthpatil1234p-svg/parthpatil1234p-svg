@@ -300,7 +300,11 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/parthpatil1234p-svg/parthpatil1234p-svg/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/parthpatil1234p-svg/parthpatil1234p-svg/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/parthpatil1234p-svg/parthpatil1234p-svg/output/github-contribution-grid-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/parthpatil1234p-svg/parthpatil1234p-svg/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+</picture>
 
 </div>
 

@@ -23,8 +23,13 @@ jobs:
         with:
           github_user_name: parthpatil1234p-svg
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?palette=github-light&color_snake=#059669
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#22c55e&color_dots=#161b22,#0e4429,#006d32,#26a641,#39d353
+
+      - name: Post-process SVGs (Universal Clean Aesthetics)
+        run: |
+          sed -i 's/\.u{/\.u{display:none;opacity:0;/g' dist/*.svg
+          sed -i 's/viewBox="-16 -32 880 192" width="880" height="192"/viewBox="-16 -16 880 144" width="880" height="144"/g' dist/*.svg
 
       - name: Deploy to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
