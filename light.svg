@@ -1,88 +1,187 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="610" viewBox="0 0 1180 610" role="img" aria-label="Parth Patil GitHub profile hero">
-<defs>
-  <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-    <stop offset="0%" stop-color="#7C3AED"><animate attributeName="stop-color" values="#7C3AED;#22D3EE;#10B981;#7C3AED" dur="8s" repeatCount="indefinite"/></stop>
-    <stop offset="50%" stop-color="#22D3EE"><animate attributeName="stop-color" values="#22D3EE;#10B981;#7C3AED;#22D3EE" dur="8s" repeatCount="indefinite"/></stop>
-    <stop offset="100%" stop-color="#10B981"><animate attributeName="stop-color" values="#10B981;#7C3AED;#22D3EE;#10B981" dur="8s" repeatCount="indefinite"/></stop>
-  </linearGradient>
-  <radialGradient id="bg1"><stop stop-color="#2563EB" stop-opacity=".42"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
-  <radialGradient id="bg2"><stop stop-color="#06B6D4" stop-opacity=".22"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
-  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-  <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
-  <clipPath id="clip"><rect x="12" y="12" width="1156" height="586" rx="34"/></clipPath>
-</defs>
-<rect width="1180" height="610" rx="34" fill="#FFFFFF"/>
-<g clip-path="url(#clip)">
-  <circle cx="120" cy="80" r="260" fill="url(#bg1)"><animateTransform attributeName="transform" type="translate" values="0 0;70 25;0 0" dur="12s" repeatCount="indefinite"/></circle>
-  <circle cx="1030" cy="510" r="310" fill="url(#bg2)"><animateTransform attributeName="transform" type="translate" values="0 0;-60 -35;0 0" dur="15s" repeatCount="indefinite"/></circle>
-  <path d="M0 120H1180M0 300H1180M0 480H1180" stroke="#fff" stroke-opacity=".025"/>
-  <g fill="#22D3EE" opacity=".45">
-    <circle cx="76" cy="110" r="1.7"><animate attributeName="cy" values="110;95;110" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="510" cy="75" r="1.4"><animate attributeName="cy" values="75;105;75" dur="5s" repeatCount="indefinite"/></circle>
-    <circle cx="1080" cy="150" r="1.6"><animate attributeName="cy" values="150;125;150" dur="3.5s" repeatCount="indefinite"/></circle>
-    <circle cx="920" cy="545" r="1.5"><animate attributeName="cy" values="545;520;545" dur="4.5s" repeatCount="indefinite"/></circle>
-  </g>
-  <rect x="24" y="24" width="1132" height="562" rx="28" fill="#0F172A" fill-opacity=".72" stroke="#fff" stroke-opacity=".08"/>
-  <rect x="26" y="26" width="1128" height="558" rx="26" fill="none" stroke="url(#accent)" stroke-opacity=".28">
-    <animate attributeName="stroke-opacity" values=".15;.55;.15" dur="4s" repeatCount="indefinite"/>
-  </rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="580" viewBox="0 0 1180 580" role="img" aria-label="Parth Patil Profile Header (Light Mode)">
+  <defs>
+    <pattern id="grid-light" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#000000" stroke-opacity="0.03" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="card-border-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E4E4E7"/>
+      <stop offset="50%" stop-color="#D4D4D8"/>
+      <stop offset="100%" stop-color="#E4E4E7"/>
+    </linearGradient>
+  </defs>
 
-  <!-- Left ASCII / identity -->
-  <g transform="translate(70 102)">
-    <text x="0" y="0" font-family="monospace" font-size="13" fill="#475569">$ whoami</text>
-    <g font-family="monospace" font-size="12" fill="url(#accent)" filter="url(#glow)">
-      <text x="0" y="48" opacity="0"><animate attributeName="opacity" values="0;1" begin=".2s" dur=".5s" fill="freeze"/>(づ｡◕‿‿◕｡)づ</text>
-      <text x="0" y="66" opacity="0"><animate attributeName="opacity" values="0;1" begin=".45s" dur=".5s" fill="freeze"/>      ╭──────────╮</text>
-      <text x="0" y="84" opacity="0"><animate attributeName="opacity" values="0;1" begin=".7s" dur=".5s" fill="freeze"/>      │  PARTH   │</text>
-      <text x="0" y="102" opacity="0"><animate attributeName="opacity" values="0;1" begin=".95s" dur=".5s" fill="freeze"/>      │  PATIL    │</text>
-      <text x="0" y="120" opacity="0"><animate attributeName="opacity" values="0;1" begin="1.2s" dur=".5s" fill="freeze"/>      ╰──────────╯</text>
-      <text x="0" y="138" opacity="0"><animate attributeName="opacity" values="0;1" begin="1.45s" dur=".5s" fill="freeze"/>        ╱╲  ╱╲</text>
-      <text x="0" y="156" opacity="0"><animate attributeName="opacity" values="0;1" begin="1.7s" dur=".5s" fill="freeze"/>       ╱  ╲╱  ╲</text>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .pulse-dot { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+    .blink { animation: blink 1s step-end infinite; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+  </style>
+
+  <!-- Base Canvas -->
+  <rect width="1180" height="580" rx="16" fill="#FAFAFA"/>
+  <rect width="1180" height="580" rx="16" fill="url(#grid-light)"/>
+  <rect x="1" y="1" width="1178" height="578" rx="15" fill="none" stroke="url(#card-border-light)" stroke-width="1.2"/>
+
+  <!-- Terminal Window Bar -->
+  <rect x="0" y="0" width="1180" height="46" rx="16" fill="#F4F4F5"/>
+  <rect x="0" y="24" width="1180" height="22" fill="#F4F4F5"/>
+  <line x1="0" y1="46" x2="1180" y2="46" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- macOS Window Controls -->
+  <circle cx="30" cy="23" r="5.5" fill="#EF4444"/>
+  <circle cx="50" cy="23" r="5.5" fill="#EAB308"/>
+  <circle cx="70" cy="23" r="5.5" fill="#22C55E"/>
+
+  <!-- Window Title -->
+  <text x="590" y="28" class="mono" font-size="12" fill="#71717A" text-anchor="middle">parthpatil1234p-svg@github-profile ~ zsh</text>
+
+  <!-- Git Branch Badge (Right) -->
+  <g transform="translate(1040, 15)">
+    <rect width="110" height="18" rx="9" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+    <circle cx="12" cy="9" r="3.5" fill="#059669" class="pulse-dot"/>
+    <text x="24" y="13" class="mono" font-size="10.5" fill="#52525B">main · synced</text>
+  </g>
+
+  <!-- ==================== LEFT COLUMN: DEVELOPER IDENTITY ==================== -->
+  <g transform="translate(42, 76)">
+    <!-- Command Prompt -->
+    <text x="0" y="20" class="mono" font-size="13" fill="#059669">$</text>
+    <text x="18" y="20" class="mono" font-size="13" fill="#18181B">whoami --verbose</text>
+
+    <!-- Name & Primary Title -->
+    <text x="0" y="66" class="sans" font-size="34" font-weight="700" fill="#09090B" letter-spacing="-0.5">Parth Patil</text>
+    <text x="0" y="94" class="mono" font-size="14.5" fill="#52525B">Full Stack Web Developer · AI Builder</text>
+
+    <!-- Active Status Badge -->
+    <g transform="translate(0, 114)">
+      <rect width="250" height="24" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+      <circle cx="12" cy="12" r="3.5" fill="#059669" class="pulse-dot"/>
+      <text x="24" y="16" class="mono" font-size="10.5" font-weight="600" fill="#047857" letter-spacing="0.5">OPEN TO OPPORTUNITIES</text>
     </g>
-    <text x="0" y="212" font-family="monospace" font-size="12" fill="#475569">BCA STUDENT • FULL STACK • AI</text>
-    <text x="0" y="242" font-family="monospace" font-size="11" fill="#64748B">LEARN → BUILD → IMPROVE → REPEAT</text>
-  </g>
 
-  <!-- Right terminal -->
-  <g transform="translate(500 72)">
-    <rect width="590" height="458" rx="20" fill="#FFFFFF" fill-opacity=".88" stroke="#fff" stroke-opacity=".08"/>
-    <circle cx="24" cy="24" r="5" fill="#7C3AED"/><circle cx="42" cy="24" r="5" fill="#22D3EE"/><circle cx="60" cy="24" r="5" fill="#10B981"/>
-    <text x="88" y="29" font-family="monospace" font-size="11" fill="#64748B">parth@github: ~/profile</text>
+    <!-- Metadata Table / Specs -->
+    <g transform="translate(0, 168)" class="mono" font-size="12">
+      <!-- Degree -->
+      <text x="0" y="0" fill="#71717A">EDUCATION</text>
+      <text x="110" y="0" fill="#18181B">BCA · 2nd Year (2026–2027)</text>
 
-    <text x="34" y="78" font-family="monospace" font-size="14" fill="#475569">Hi 👋</text>
-    <text x="34" y="112" font-family="system-ui,sans-serif" font-size="30" font-weight="700" fill="#0F172A">I'm Parth Patil</text>
-    <text x="34" y="144" font-family="monospace" font-size="15" fill="url(#accent)">BCA Student | Full Stack Web Developer</text>
-    <text x="34" y="169" font-family="monospace" font-size="15" fill="#22D3EE">AI Explorer</text>
-    <rect x="34" y="179" width="9" height="18" fill="#22D3EE" opacity=".9"><animate attributeName="opacity" values=".1;1;.1" dur="1s" repeatCount="indefinite"/></rect>
+      <!-- College -->
+      <text x="0" y="28" fill="#71717A">COLLEGE</text>
+      <text x="110" y="28" fill="#18181B">G.H. Raisoni College of Eng. &amp; Mgmt</text>
 
-    <g font-family="monospace" font-size="12">
-      <text x="34" y="228" fill="#7C3AED">location</text><text x="130" y="228" fill="#334155">Raver, Jalgaon, Maharashtra</text>
-      <text x="34" y="256" fill="#7C3AED">education</text><text x="130" y="256" fill="#334155">BCA • 2nd Year</text>
-      <text x="34" y="284" fill="#7C3AED">college</text><text x="130" y="284" fill="#334155">G H Raisoni College of Engineering</text>
-      <text x="130" y="302" fill="#334155">and Management, Jalgaon</text>
-      <text x="34" y="330" fill="#7C3AED">focus</text><text x="130" y="330" fill="#334155">Full Stack Web Development • Generative AI</text>
-      <text x="34" y="358" fill="#7C3AED">email</text><text x="130" y="358" fill="#334155">parthpatil1234p@gmail.com</text>
+      <!-- Location -->
+      <text x="0" y="56" fill="#71717A">LOCATION</text>
+      <text x="110" y="56" fill="#18181B">Raver, Jalgaon, Maharashtra, India</text>
+
+      <!-- Focus -->
+      <text x="0" y="84" fill="#71717A">FOCUS</text>
+      <text x="110" y="84" fill="#059669">Web Architecture · Explainable AI</text>
+
+      <!-- Email -->
+      <text x="0" y="112" fill="#71717A">CONTACT</text>
+      <text x="110" y="112" fill="#18181B">parthpatil1234p@gmail.com</text>
     </g>
 
-    <text x="34" y="397" font-family="monospace" font-size="11" fill="#64748B">skills</text>
-    <g font-family="monospace" font-size="11">
-      <rect x="34" y="408" width="165" height="28" rx="14" fill="#7C3AED" fill-opacity=".16" stroke="#7C3AED" stroke-opacity=".5"/>
-      <text x="48" y="427" fill="#E9D5FF">FULL STACK WEB DEV</text>
-      <rect x="209" y="408" width="105" height="28" rx="14" fill="#22D3EE" fill-opacity=".12" stroke="#22D3EE" stroke-opacity=".5"/>
-      <text x="229" y="427" fill="#CFFAFE">AI EXPLORER</text>
+    <!-- Skills Badges / Chips -->
+    <g transform="translate(0, 318)" class="mono" font-size="11">
+      <text x="0" y="0" fill="#71717A">CORE TOOLKIT</text>
+
+      <g transform="translate(0, 14)">
+        <rect x="0" y="0" width="76" height="24" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+        <text x="38" y="16" text-anchor="middle" fill="#18181B">React 18</text>
+
+        <rect x="84" y="0" width="76" height="24" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+        <text x="122" y="16" text-anchor="middle" fill="#18181B">Next.js</text>
+
+        <rect x="168" y="0" width="94" height="24" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+        <text x="215" y="16" text-anchor="middle" fill="#18181B">TypeScript</text>
+
+        <rect x="270" y="0" width="76" height="24" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+        <text x="308" y="16" text-anchor="middle" fill="#18181B">FastAPI</text>
+
+        <rect x="354" y="0" width="76" height="24" rx="6" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+        <text x="392" y="16" text-anchor="middle" fill="#18181B">Python</text>
+
+        <rect x="438" y="0" width="86" height="24" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+        <text x="481" y="16" text-anchor="middle" fill="#047857">Supabase</text>
+      </g>
     </g>
   </g>
 
-  <g transform="translate(70 510)" font-family="monospace" font-size="11">
-    <text x="0" y="0" fill="#64748B">CONNECT</text>
-    <text x="86" y="0" fill="#0F172A">GitHub: parthpatil1234p-svg</text>
-    <text x="300" y="0" fill="#22D3EE">LinkedIn</text>
-    <text x="380" y="0" fill="#64748B">•</text>
-    <text x="400" y="0" fill="#475569">Portfolio: coming soon</text>
+  <!-- Center Divider Line -->
+  <line x1="590" y1="70" x2="590" y2="490" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- ==================== RIGHT COLUMN: VERIFIED SHIPPED WORK ==================== -->
+  <g transform="translate(626, 76)">
+    <!-- Sub-header -->
+    <text x="0" y="20" class="mono" font-size="13" fill="#059669">$</text>
+    <text x="18" y="20" class="mono" font-size="13" fill="#18181B">systemctl list-deployments --active</text>
+
+    <!-- Project 1: ScamShield AI -->
+    <g transform="translate(0, 48)">
+      <rect width="512" height="74" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+      <circle cx="20" cy="24" r="4" fill="#059669"/>
+      <text x="34" y="28" class="sans" font-size="14.5" font-weight="600" fill="#09090B">ScamShield AI</text>
+      <rect x="156" y="15" width="84" height="18" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="198" y="27" class="mono" font-size="9.5" fill="#52525B" text-anchor="middle">SIH PROJECT</text>
+
+      <text x="34" y="47" class="mono" font-size="11" fill="#71717A">Explainable AI Threat Intel · 9 Risk Signals · FastAPI + React</text>
+      <text x="34" y="63" class="mono" font-size="10.5" fill="#059669">● LIVE: scamshield-ai-beta.vercel.app</text>
+    </g>
+
+    <!-- Project 2: MargDarshak AI -->
+    <g transform="translate(0, 134)">
+      <rect width="512" height="74" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+      <circle cx="20" cy="24" r="4" fill="#059669"/>
+      <text x="34" y="28" class="sans" font-size="14.5" font-weight="600" fill="#09090B">MargDarshak AI (मार्गदर्शक AI)</text>
+      <rect x="250" y="15" width="104" height="18" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="302" y="27" class="mono" font-size="9.5" fill="#52525B" text-anchor="middle">HACKMATRIX 5.0</text>
+
+      <text x="34" y="47" class="mono" font-size="11" fill="#71717A">Class 10 to Career Path Simulator · Contingency Engine · Gemini AI</text>
+      <text x="34" y="63" class="mono" font-size="10.5" fill="#059669">● LIVE: margdarshak-ai-six.vercel.app</text>
+    </g>
+
+    <!-- Project 3: Disheera -->
+    <g transform="translate(0, 220)">
+      <rect width="512" height="74" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+      <circle cx="20" cy="24" r="4" fill="#059669"/>
+      <text x="34" y="28" class="sans" font-size="14.5" font-weight="600" fill="#09090B">Disheera (CareerPath AI)</text>
+      <rect x="222" y="15" width="98" height="18" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="271" y="27" class="mono" font-size="9.5" fill="#52525B" text-anchor="middle">HACK 2 IGNITE</text>
+
+      <text x="34" y="47" class="mono" font-size="11" fill="#71717A">Autonomous Career Guidance · Lightcast Skills · Supabase Postgres</text>
+      <text x="34" y="63" class="mono" font-size="10.5" fill="#059669">● LIVE: disheera.site</text>
+    </g>
+
+    <!-- Project 4: DermaScan AI -->
+    <g transform="translate(0, 306)">
+      <rect width="512" height="66" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+      <circle cx="20" cy="22" r="4" fill="#D97706"/>
+      <text x="34" y="26" class="sans" font-size="14.5" font-weight="600" fill="#09090B">DermaScan AI</text>
+      <rect x="146" y="13" width="102" height="18" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="197" y="25" class="mono" font-size="9.5" fill="#52525B" text-anchor="middle">ACADEMIC MINI</text>
+
+      <text x="34" y="45" class="mono" font-size="11" fill="#71717A">Dermatological Screening &amp; Cosmetic Ingredient Safety · FastAPI</text>
+    </g>
   </g>
 
-  <rect x="0" y="0" width="1180" height="2" fill="url(#accent)" opacity=".55">
-    <animate attributeName="y" values="-5;610;-5" dur="7s" repeatCount="indefinite"/>
-  </rect>
-</g>
+  <!-- ==================== BOTTOM STATUS BAR ==================== -->
+  <line x1="0" y1="524" x2="1180" y2="524" stroke="#E4E4E7" stroke-width="1"/>
+
+  <g transform="translate(32, 552)" class="mono" font-size="11.5">
+    <text x="0" y="0" fill="#71717A">GITHUB: <tspan fill="#18181B">parthpatil1234p-svg</tspan></text>
+    <text x="240" y="0" fill="#71717A">LINKEDIN: <tspan fill="#18181B">parth-patil-962a663b8</tspan></text>
+    <text x="520" y="0" fill="#71717A">PHILOSOPHY: <tspan fill="#059669">BUILD • LEARN • DEBUG • REPEAT</tspan></text>
+
+    <!-- Blinking Terminal Prompt -->
+    <text x="1110" y="0" fill="#059669" class="blink">█</text>
+  </g>
 </svg>

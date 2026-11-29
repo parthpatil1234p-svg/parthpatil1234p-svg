@@ -15,22 +15,22 @@
 <br/>
 
 <a href="https://readme-typing-svg.demolab.com">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=760&lines=Full+Stack+Web+Developer+%7C+AI+Builder;Building+Production-Ready+Web+%26+XAI+Systems;SIH+%26+HackMatrix+Participant;Learning+%E2%86%92+Building+%E2%86%92+Improving+%E2%86%92+Repeating" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=760&lines=Full+Stack+Web+Developer+%7C+AI+Builder;Building+Production-Ready+Web+%26+XAI+Systems;SIH+%26+HackMatrix+Participant;Learning+%E2%86%92+Building+%E2%86%92+Improving+%E2%86%92+Repeating" alt="Typing SVG"/>
 </a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/Degree-BCA%20(2nd%20Year)-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white"/>
-<img src="https://img.shields.io/badge/Institution-G.H.%20Raisoni%20College-4F46E5?style=for-the-badge&logo=google-scholar&logoColor=white"/>
-<img src="https://img.shields.io/badge/Location-Maharashtra%2C%20India-06B6D4?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+<img src="https://img.shields.io/badge/Degree-BCA%20(2nd%20Year)-18181B?style=for-the-badge&logo=bookstack&logoColor=10B981"/>
+<img src="https://img.shields.io/badge/Institution-G.H.%20Raisoni%20College-18181B?style=for-the-badge&logo=google-scholar&logoColor=white"/>
+<img src="https://img.shields.io/badge/Location-Maharashtra%2C%20India-18181B?style=for-the-badge&logo=googlemaps&logoColor=10B981"/>
 
 <br/><br/>
 
 <a href="https://www.linkedin.com/in/parth-patil-962a663b8">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-18181B?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="mailto:parthpatil1234p@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Contact-18181B?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/parthpatil1234p-svg">
   <img src="https://img.shields.io/badge/GitHub-Profile-18181B?style=for-the-badge&logo=github&logoColor=white"/>
@@ -38,7 +38,7 @@
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=parthpatil1234p-svg&style=flat-square&color=7C3AED&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=parthpatil1234p-svg&style=flat-square&color=10B981&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -234,7 +234,7 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 <div align="center">
 
 <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Argon2-7C3AED?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/Argon2-18181B?style=for-the-badge&logoColor=white"/>
 <img src="https://img.shields.io/badge/Zero--Trust%20Lexical%20Security-10B981?style=for-the-badge&logo=shield&logoColor=white"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -263,12 +263,12 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=parthpatil1234p-svg&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Statistics"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthpatil1234p-svg&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=parthpatil1234p-svg&show_icons=true&hide_border=true&theme=github_dark&include_all_commits=true&count_private=true" alt="GitHub Statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=parthpatil1234p-svg&layout=compact&hide_border=true&theme=github_dark&langs_count=8" alt="Top Languages"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=parthpatil1234p-svg&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+<img src="https://streak-stats.demolab.com?user=parthpatil1234p-svg&theme=github_dark&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -280,7 +280,7 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=parthpatil1234p-svg&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=parthpatil1234p-svg&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" alt="GitHub Trophies"/>
 
 </div>
 
@@ -290,7 +290,7 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=parthpatil1234p-svg&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Activity"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=parthpatil1234p-svg&theme=github-dark&hide_border=true&area=true" alt="GitHub Contribution Activity"/>
 
 </div>
 
@@ -332,11 +332,11 @@ open_for:
 <div align="center">
 
 <a href="mailto:parthpatil1234p@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-parthpatil1234p%40gmail.com-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Gmail-parthpatil1234p%40gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/parth-patil-962a663b8">
-  <img src="https://img.shields.io/badge/LinkedIn-Parth%20Patil-4F46E5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Parth%20Patil-18181B?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://github.com/parthpatil1234p-svg">
@@ -361,6 +361,6 @@ Trademarks, product names, and company logos referenced remain the property of t
 
 ### `BUILD • LEARN • DEBUG • IMPROVE • REPEAT`
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7C3AED,50:4F46E5,100:06B6D4" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:09090B,50:18181B,100:27272A" width="100%"/>
 
 </div>
