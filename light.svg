@@ -125,8 +125,20 @@
     <text x="0" y="20" class="mono" font-size="13" fill="#059669">$</text>
     <text x="18" y="20" class="mono" font-size="13" fill="#18181B">systemctl list-deployments --active</text>
 
-    <!-- Project 1: ScamShield AI -->
+    <!-- Project 1: Disheera -->
     <g transform="translate(0, 48)">
+      <rect width="512" height="74" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+      <circle cx="20" cy="24" r="4" fill="#059669"/>
+      <text x="34" y="28" class="sans" font-size="14.5" font-weight="600" fill="#09090B">Disheera (CareerPath AI)</text>
+      <rect x="222" y="15" width="98" height="18" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+      <text x="271" y="27" class="mono" font-size="9.5" fill="#52525B" text-anchor="middle">HACK 2 IGNITE</text>
+
+      <text x="34" y="47" class="mono" font-size="11" fill="#71717A">Autonomous Career Guidance · Lightcast Skills · Supabase Postgres</text>
+      <text x="34" y="63" class="mono" font-size="10.5" fill="#059669">● LIVE: disheera.site</text>
+    </g>
+
+    <!-- Project 2: ScamShield AI -->
+    <g transform="translate(0, 134)">
       <rect width="512" height="74" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
       <circle cx="20" cy="24" r="4" fill="#059669"/>
       <text x="34" y="28" class="sans" font-size="14.5" font-weight="600" fill="#09090B">ScamShield AI</text>
@@ -137,8 +149,8 @@
       <text x="34" y="63" class="mono" font-size="10.5" fill="#059669">● LIVE: scamshield-ai-beta.vercel.app</text>
     </g>
 
-    <!-- Project 2: MargDarshak AI -->
-    <g transform="translate(0, 134)">
+    <!-- Project 3: MargDarshak AI -->
+    <g transform="translate(0, 220)">
       <rect width="512" height="74" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
       <circle cx="20" cy="24" r="4" fill="#059669"/>
       <text x="34" y="28" class="sans" font-size="14.5" font-weight="600" fill="#09090B">MargDarshak AI (मार्गदर्शक AI)</text>
@@ -147,18 +159,6 @@
 
       <text x="34" y="47" class="mono" font-size="11" fill="#71717A">Class 10 to Career Path Simulator · Contingency Engine · Gemini AI</text>
       <text x="34" y="63" class="mono" font-size="10.5" fill="#059669">● LIVE: margdarshak-ai-six.vercel.app</text>
-    </g>
-
-    <!-- Project 3: Disheera -->
-    <g transform="translate(0, 220)">
-      <rect width="512" height="74" rx="10" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
-      <circle cx="20" cy="24" r="4" fill="#059669"/>
-      <text x="34" y="28" class="sans" font-size="14.5" font-weight="600" fill="#09090B">Disheera (CareerPath AI)</text>
-      <rect x="222" y="15" width="98" height="18" rx="4" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
-      <text x="271" y="27" class="mono" font-size="9.5" fill="#52525B" text-anchor="middle">HACK 2 IGNITE</text>
-
-      <text x="34" y="47" class="mono" font-size="11" fill="#71717A">Autonomous Career Guidance · Lightcast Skills · Supabase Postgres</text>
-      <text x="34" y="63" class="mono" font-size="10.5" fill="#059669">● LIVE: disheera.site</text>
     </g>
 
     <!-- Project 4: DermaScan AI -->

@@ -80,7 +80,25 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 
 ## `> featured_projects`
 
-### 1. 🛡️ ScamShield AI — *Explainable AI Investment & Trading Scam Detection System*
+### 1. 🚀 Disheera (CareerPath AI) — *Autonomous Career Guidance & Talent Intelligence Platform*
+> **Hack 2 Ignite / Seva Innovation Challenge** · Enterprise talent platform delivering verified skill roadmaps for students, placement telemetry for universities, and candidate evaluation pipelines for recruiters.
+
+<div align="center">
+
+[![Live Domain](https://img.shields.io/badge/Live%20Domain-disheera.site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://disheera.site)
+[![Vercel Mirror](https://img.shields.io/badge/Vercel%20Mirror-careerpath--ai--jade-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://careerpath--ai--jade.vercel.app)
+[![API Gateway](https://img.shields.io/badge/API%20Gateway-Render%20Cloud-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://api.disheera.site/api/health)
+[![License](https://img.shields.io/badge/License-GNU%20AGPLv3-blue.svg?style=for-the-badge)](LICENSE)
+
+</div>
+
+* **Architecture & Stack**: Pure Supabase PostgreSQL, Prisma ORM, Vercel Global Edge, Render Cloud API Gateway.
+* **Skill Taxonomy Engine**: Integrated with Lightcast Open Skills Engine for real-time market alignment.
+* **Telemetry & Automation**: Automated retention nudges, streak tracking cron jobs, and deterministic 60/25/15 scoring formula (**26/26 API endpoints passing**).
+
+---
+
+### 2. 🛡️ ScamShield AI — *Explainable AI Investment & Trading Scam Detection System*
 > **Smart India Hackathon Project** · Multi-signal threat intelligence platform evaluating deceptive online investment offerings, fraudulent financial schemas, and high-risk URL patterns.
 
 <div align="center">
@@ -102,7 +120,7 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 
 ---
 
-### 2. 🧭 MargDarshak AI (मार्गदर्शक AI) — *Career Path Simulator: Class 10 to Career*
+### 3. 🧭 MargDarshak AI (मार्गदर्शक AI) — *Career Path Simulator: Class 10 to Career*
 > **HackMatrix 5.0 (PCCOE Pune)** · Interactive career simulator transforming academic uncertainty into data-backed career roadmaps beyond the traditional engineering/medical binary.
 
 <div align="center">
@@ -117,24 +135,6 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 * **Architecture & Stack**: Next.js App Router, React, Tailwind CSS, Render Cloud API, Google Gemini AI Engine.
 * **Core Capabilities**: Intelligent multi-pathway career modeling, What-If contingency analysis, and financial ROI calculators for higher education investments.
 * **Quality Assurance**: Automated regression test suite (**18/18 tests passing**). Aligned with UN Sustainable Development Goals (SDG 4: Quality Education, SDG 8: Decent Work).
-
----
-
-### 3. 🚀 Disheera (CareerPath AI) — *Autonomous Career Guidance & Talent Intelligence Platform*
-> **Hack 2 Ignite / Seva Innovation Challenge** · Enterprise talent platform delivering verified skill roadmaps for students, placement telemetry for universities, and candidate evaluation pipelines for recruiters.
-
-<div align="center">
-
-[![Live Domain](https://img.shields.io/badge/Live%20Domain-disheera.site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://disheera.site)
-[![Vercel Mirror](https://img.shields.io/badge/Vercel%20Mirror-careerpath--ai--jade-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://careerpath--ai--jade.vercel.app)
-[![API Gateway](https://img.shields.io/badge/API%20Gateway-Render%20Cloud-46E3B7?style=for-the-badge&logo=render&logoColor=black)](https://api.disheera.site/api/health)
-[![License](https://img.shields.io/badge/License-GNU%20AGPLv3-blue.svg?style=for-the-badge)](LICENSE)
-
-</div>
-
-* **Architecture & Stack**: Pure Supabase PostgreSQL, Prisma ORM, Vercel Global Edge, Render Cloud API Gateway.
-* **Skill Taxonomy Engine**: Integrated with Lightcast Open Skills Engine for real-time market alignment.
-* **Telemetry & Automation**: Automated retention nudges, streak tracking cron jobs, and deterministic 60/25/15 scoring formula (**26/26 API endpoints passing**).
 
 ---
 
@@ -250,9 +250,9 @@ I design and develop **production-grade web platforms and intelligent AI-powered
 
 | Event / Challenge | Project | Scope & Contribution | Status |
 | :--- | :--- | :--- | :---: |
+| **Hack 2 Ignite / Seva Challenge** | **Disheera** | Autonomous career guidance & university placement telemetry | 🚀 Deployed |
 | **Smart India Hackathon (SIH)** | **ScamShield AI** | Explainable AI financial fraud & scam intelligence | 🚀 Deployed |
 | **HackMatrix 5.0 (PCCOE Pune)** | **MargDarshak AI** | Academic contingency simulator & financial ROI engine | 🚀 Deployed |
-| **Hack 2 Ignite / Seva Challenge** | **Disheera** | Autonomous career guidance & university placement telemetry | 🚀 Deployed |
 | **Academic Mini Project (BCA)** | **DermaScan AI** | Autonomous dermatological screening & ingredient safety | 🎓 Evaluated |
 
 ---
