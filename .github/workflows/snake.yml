@@ -29,6 +29,8 @@ jobs:
 
       - name: Post-process SVGs (Universal Clean Aesthetics)
         run: |
+          sudo chown -R $USER:$USER dist
+          sudo chmod -R 777 dist
           sed -i 's/\.u{/\.u{display:none;opacity:0;/g' dist/*.svg
           sed -i 's/viewBox="-16 -32 880 192" width="880" height="192"/viewBox="-16 -16 880 144" width="880" height="144"/g' dist/*.svg
 
