@@ -1,0 +1,19 @@
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/
+
+# Dependencies & Build
+node_modules/
+dist/
+build/
+out/
+
+# Environment & Secrets
+.env
+.env*.local
+*.env
+
+# Operating System & IDE
+.DS_Store
+Thumbs.db
+*.log
+

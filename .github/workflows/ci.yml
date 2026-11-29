@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Validate Profile Assets
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check Core Assets Exist
+        run: |
+          echo "Verifying profile assets..."
+          test -f README.md || { echo "README.md missing"; exit 1; }
+          test -f dark.svg || { echo "dark.svg missing"; exit 1; }
+          test -f light.svg || { echo "light.svg missing"; exit 1; }
+          echo "All core profile assets present."
