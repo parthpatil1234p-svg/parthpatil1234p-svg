@@ -29,7 +29,7 @@
 <a href="https://www.linkedin.com/in/parth-patil-962a663b8">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-18181B?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:parthpatil1234p@gmail.com">
+<a href="mailto:parthpatil@disheera.site">
   <img src="https://img.shields.io/badge/Email-Contact-18181B?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://github.com/parthpatil1234p-svg">
@@ -335,8 +335,8 @@ open_for:
 
 <div align="center">
 
-<a href="mailto:parthpatil1234p@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-parthpatil1234p%40gmail.com-18181B?style=for-the-badge&logo=gmail&logoColor=white"/>
+<a href="mailto:parthpatil@disheera.site">
+  <img src="https://img.shields.io/badge/Email-parthpatil%40disheera.site-18181B?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/parth-patil-962a663b8">
